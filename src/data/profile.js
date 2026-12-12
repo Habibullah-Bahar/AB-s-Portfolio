@@ -43,8 +43,8 @@ export const about = {
 // email: 'name@example.com'
 // facebook: full profile link, for example 'https://facebook.com/your.page'
 export const contact = {
-  phone: '01749946877',
-  whatsapp: '01749946877',
+  phone: '+8801749946877',
+  whatsapp: '+8801749946877',
   email: 'abbuildingdesign@gmail.com',
   facebook: 'https://www.facebook.com/share/1HwMTzKpau/',
   whatsappMessage: 'Hello Abdullah, I would like to discuss a project.',

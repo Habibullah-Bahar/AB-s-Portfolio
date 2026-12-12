@@ -23,7 +23,7 @@ export const about = {
 
   education: [
     {
-      degree: 'Diploma in Civil Engineering',
+      degree: 'Civil Engineering',
       school: 'Dhaka Polytechnic Institute',
       country: 'Bangladesh',
     },
@@ -43,10 +43,10 @@ export const about = {
 // email: 'name@example.com'
 // facebook: full profile link, for example 'https://facebook.com/your.page'
 export const contact = {
-  phone: '',
-  whatsapp: '',
-  email: '',
-  facebook: '',
+  phone: '01749946877',
+  whatsapp: '01749946877',
+  email: 'abbuildingdesign@gmail.com',
+  facebook: 'https://www.facebook.com/share/1HwMTzKpau/',
   whatsappMessage: 'Hello Abdullah, I would like to discuss a project.',
 }
 

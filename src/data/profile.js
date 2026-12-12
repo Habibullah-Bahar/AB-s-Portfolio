@@ -4,7 +4,7 @@
 // ============================================================
 
 export const profile = {
-  name: 'Abdullah',
+  name: 'Abdullah Belal',
   title: 'Civil Engineer & Architectural Floor Plan Designer',
   headline: 'Designing Spaces. Visualizing Possibilities.',
   description:

@@ -17,7 +17,7 @@ export const profile = {
 }
 
 // ---------- About section ----------
-export const about = {
+export const about = { 
   intro:
     'Civil Engineering graduate and architectural floor plan designer, focused on 2D and 3D floor plans and residential planning.',
 

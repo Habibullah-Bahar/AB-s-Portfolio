@@ -1,0 +1,79 @@
+@import 'tailwindcss';
+
+/* ---------- Design tokens (colors + font) ---------- */
+@theme {
+  --color-ink: #101c2c;      /* primary dark background */
+  --color-slate: #202a35;    /* secondary dark background */
+  --color-paper: #f7f8fa;    /* light background */
+  --color-brass: #c9a46a;    /* accent */
+  --color-text: #252525;     /* primary text on light */
+  --color-muted: #5b6470;    /* secondary text on light (AA contrast) */
+  --color-mist: #b4bdc8;     /* secondary text on dark */
+  --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ---------- Base ---------- */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 72px; /* space for the sticky navbar */
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  background: var(--color-paper);
+  overflow-x: hidden;
+}
+
+/* Visible keyboard focus everywhere */
+:focus-visible {
+  outline: 2px solid var(--color-brass);
+  outline-offset: 3px;
+}
+
+/* ---------- Scroll reveal (used with the Reveal component) ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---------- Hero floor-plan drawing (plays once on page load) ---------- */
+.draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: draw 2.8s ease forwards;
+}
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Light grid paper texture for the hero */
+.grid-paper {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* ---------- Respect "reduce motion" ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .draw {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}
